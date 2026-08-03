@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LifeLink Blood Donation</title>
+    <meta
+      name="description"
+      content="LifeLink Blood Donation connects donors, blood seekers, and local camps with a fast and compassionate experience."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero" id="home">
+      <nav class="navbar">
+        <a class="brand" href="#home">LifeLink</a>
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <div class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#about">About Us</a>
+          <a href="#donor">Become a Donor</a>
+          <a href="#find-blood">Find Blood</a>
+          <a href="#camps">Blood Camps</a>
+          <a href="#emergency">Emergency Request</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="eyebrow">Saving lives together</p>
+          <h1>LifeLink Blood Donation</h1>
+          <p class="hero-copy">
+            Join a compassionate network of donors and hospitals to make blood access fast,
+            reliable, and life-saving.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#donor">Register as Donor</a>
+            <a class="btn btn-secondary" href="#emergency">Request Blood</a>
+          </div>
+          <ul class="hero-points">
+            <li>Verified donor matching</li>
+            <li>Rapid emergency support</li>
+            <li>Community blood camps</li>
+          </ul>
+        </div>
+        <div class="hero-card">
+          <div class="pulse-ring"></div>
+          <div class="hero-card-content">
+            <h3>Today’s Need</h3>
+            <p>Urgent O- and B+ units are in demand in metro hospitals.</p>
+            <div class="hero-metric">
+              <span>24/7</span>
+              <small>Emergency support</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="stats">
+        <div class="stat-card">
+          <strong>1.2k+</strong>
+          <span>Active donors</span>
+        </div>
+        <div class="stat-card">
+          <strong>450+</strong>
+          <span>Lives supported</span>
+        </div>
+        <div class="stat-card">
+          <strong>38</strong>
+          <span>Community camps</span>
+        </div>
+        <div class="stat-card">
+          <strong>98%</strong>
+          <span>Response rate</span>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">About Us</p>
+          <h2>Why blood donation matters</h2>
+        </div>
+        <div class="about-grid">
+          <div class="card about-card">
+            <h3>Safe and simple</h3>
+            <p>
+              Our platform connects trustworthy donors with patients in need through a secure,
+              user-friendly experience.
+            </p>
+          </div>
+          <div class="card about-card">
+            <h3>Community-driven</h3>
+            <p>
+              Blood camps, outreach events, and digital requests keep our network responsive
+              across cities and neighborhoods.
+            </p>
+          </div>
+          <div class="card about-card">
+            <h3>Fast coordination</h3>
+            <p>
+              Emergency requests are routed instantly so hospitals and families receive support
+              as quickly as possible.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt-section" id="donor">
+        <div class="section-heading">
+          <p class="eyebrow">Become a Donor</p>
+          <h2>Register in minutes</h2>
+        </div>
+        <div class="form-grid">
+          <form id="donorForm" class="card form-card">
+            <label>
+              Full Name
+              <input type="text" id="name" required />
+            </label>
+            <label>
+              Age
+              <input type="number" id="age" min="18" max="65" required />
+            </label>
+            <label>
+              Blood Group
+              <select id="bloodGroup" required>
+                <option value="">Select</option>
+                <option>A+</option>
+                <option>A-</option>
+                <option>B+</option>
+                <option>B-</option>
+                <option>AB+</option>
+                <option>AB-</option>
+                <option>O+</option>
+                <option>O-</option>
+              </select>
+            </label>
+            <label>
+              City
+              <input type="text" id="location" required />
+            </label>
+            <label>
+              Contact Number
+              <input type="tel" id="contact" required />
+            </label>
+            <button class="btn btn-primary" type="submit">Join the Network</button>
+            <p id="donorMessage" class="form-message" aria-live="polite"></p>
+          </form>
+
+          <div class="card process-card">
+            <h3>Donation process</h3>
+            <ol>
+              <li>Register with your details and availability.</li>
+              <li>Receive a request from a nearby hospital or family.</li>
+              <li>Donate safely and share your contribution.</li>
+            </ol>
+            <div class="mini-badge">Health screening before every donation</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="find-blood">
+        <div class="section-heading">
+          <p class="eyebrow">Find Blood</p>
+          <h2>Search donors near you</h2>
+        </div>
+        <div class="search-panel card">
+          <div class="search-controls">
+            <select id="searchBloodGroup">
+              <option value="">Any Blood Group</option>
+              <option>A+</option>
+              <option>A-</option>
+              <option>B+</option>
+              <option>B-</option>
+              <option>AB+</option>
+              <option>AB-</option>
+              <option>O+</option>
+              <option>O-</option>
+            </select>
+            <input type="text" id="searchCity" placeholder="Enter city" />
+            <button class="btn btn-primary" id="searchBtn">Search</button>
+          </div>
+          <div id="donorResults" class="results-grid"></div>
+        </div>
+      </section>
+
+      <section class="section alt-section" id="camps">
+        <div class="section-heading">
+          <p class="eyebrow">Blood Camps</p>
+          <h2>Upcoming donation drives</h2>
+        </div>
+        <div class="camp-grid">
+          <article class="card camp-card">
+            <h3>City Hospital Drive</h3>
+            <p>August 10 · 9:00 AM</p>
+            <p>Sector 15, Bengaluru</p>
+          </article>
+          <article class="card camp-card">
+            <h3>Community Center Camp</h3>
+            <p>August 14 · 10:30 AM</p>
+            <p>Lake View Road, Pune</p>
+          </article>
+          <article class="card camp-card">
+            <h3>College Awareness Event</h3>
+            <p>August 18 · 11:00 AM</p>
+            <p>North Campus, Jaipur</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="emergency">
+        <div class="section-heading">
+          <p class="eyebrow">Emergency Request</p>
+          <h2>Fast help for urgent needs</h2>
+        </div>
+        <div class="form-grid">
+          <form id="emergencyForm" class="card form-card">
+            <label>
+              Patient Name
+              <input type="text" id="patientName" required />
+            </label>
+            <label>
+              Blood Group Needed
+              <select id="neededGroup" required>
+                <option value="">Select</option>
+                <option>A+</option>
+                <option>A-</option>
+                <option>B+</option>
+                <option>B-</option>
+                <option>AB+</option>
+                <option>AB-</option>
+                <option>O+</option>
+                <option>O-</option>
+              </select>
+            </label>
+            <label>
+              Hospital / City
+              <input type="text" id="hospitalCity" required />
+            </label>
+            <label>
+              Contact
+              <input type="tel" id="requestContact" required />
+            </label>
+            <button class="btn btn-primary" type="submit">Send Emergency Request</button>
+            <p id="requestMessage" class="form-message" aria-live="polite"></p>
+          </form>
+
+          <div class="card process-card">
+            <h3>How emergencies are handled</h3>
+            <p>
+              Requests are shared with nearby donors so support can reach you quickly during
+              critical hours.
+            </p>
+            <div class="mini-badge">Priority response for urgent cases</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt-section" id="contact">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>We’re here for every life-saving connection</h2>
+        </div>
+        <div class="contact-card card">
+          <p>Email: support@lifelink.org</p>
+          <p>Phone: +91 1800 123 4567</p>
+          <p>Address: 42 Red Cross Avenue, New Delhi</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 LifeLink Blood Donation. Every donation saves a life.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
